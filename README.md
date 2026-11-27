@@ -112,16 +112,6 @@ Once the full 2025 corpus has been extracted, the database can support questions
 - What proportion of papers are single-authored versus coauthored?
 - How do coauthorship and institutional affiliations relate to publication patterns?
 
-## Next steps
-
-- [x] Design a normalized PostgreSQL schema
-- [x] Build extraction, transformation, validation, and loading notebooks for a saved sample
-- [x] Run basic row-count and duplicate-prevention checks on one paper
-- [ ] Test loading with diverse records, including missing metadata and multiple affiliations
-- [ ] Add referential-integrity checks and exclusion logging
-- [ ] Retrieve the complete intended OpenAlex corpus with pagination, retries, and API error handling
-- [ ] Add SQL/Python bibliometric analysis and visualizations
-
 ## Data source
 
 Publication metadata used for the sample comes from [OpenAlex](https://openalex.org/). OpenAlex identifiers, titles, author names, and topic classifications are preserved from its API response. This repository is an independent learning and analysis project, not an official OpenAlex product.
