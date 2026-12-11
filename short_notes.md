@@ -118,5 +118,3 @@ I developed a data engineering project using Python, SQL and PostgreSQL to proce
 **Current project status**
 
 The current implementation is a working ETL proof of concept tested on sample data. Automated API extraction, large-scale processing and bibliometric analysis are subsequent development stages.
-
-The project is an ETL pipeline, not an autonomous AI agent.
